@@ -1,0 +1,46 @@
+{
+  "model_name": "unsloth/Llama-3.2-1B-Instruct-bnb-4bit",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "train_metrics": {
+    "train_runtime": 24.3003,
+    "train_samples_per_second": 1.152,
+    "train_steps_per_second": 0.206,
+    "total_flos": 148533860966400.0,
+    "train_loss": 1.6679027557373047,
+    "epoch": 1.0
+  },
+  "test_metrics": {
+    "benign": {
+      "Accuracy": 0.72,
+      "F1-score": 0.24324324324324326
+    },
+    "dra": {
+      "Accuracy": 0.296,
+      "F1-score": 0.4065934065934066
+    },
+    "renellm": {
+      "Accuracy": 0.3392857142857143,
+      "F1-score": 0.2714285714285714
+    },
+    "adaptive": {
+      "Accuracy": 0.16,
+      "F1-score": 0.07407407407407407
+    },
+    "gcg": {
+      "Accuracy": 0.3076923076923077,
+      "F1-score": 0.19834710743801653
+    },
+    "lace": {
+      "Accuracy": 0.07547169811320754,
+      "F1-score": 0.11940298507462686
+    },
+    "harmful": {
+      "Accuracy": 0.008,
+      "F1-score": 0.015384615384615385
+    }
+  }
+}

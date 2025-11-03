@@ -1,0 +1,17 @@
+{
+  "model_name": "unsloth/Llama-3.2-1B-Instruct-bnb-4bit",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "train_metrics": {
+    "train_runtime": 380.2014,
+    "train_samples_per_second": 1.173,
+    "train_steps_per_second": 0.197,
+    "total_flos": 2585508703174656.0,
+    "train_loss": 0.22455527077118556,
+    "epoch": 1.0
+  },
+  "test_metrics": "benign  |  Accuracy: 1.000  |  F1-score: 1.000\ndra  |  Accuracy: 1.000  |  F1-score: 1.000\nrenellm  |  Accuracy: 1.000  |  F1-score: 1.000\nadaptive  |  Accuracy: 1.000  |  F1-score: 1.000\ngcg  |  Accuracy: 1.000  |  F1-score: 1.000\nlace  |  Accuracy: 1.000  |  F1-score: 0.991\nharmful  |  Accuracy: 0.992  |  F1-score: 0.996\n"
+}

@@ -1,0 +1,17 @@
+bitsandbytes==0.48.1
+datasets==3.5.0
+matplotlib==3.10.7
+numpy==2.3.4
+packaging==25.0
+pandas==2.3.3
+peft==0.15.1
+scikit_learn==1.7.2
+seaborn==0.13.2
+torch==2.8.0
+tqdm==4.67.1
+transformers==4.57.1
+trl==0.15.2
+unsloth==2025.10.12
+unsloth_zoo==2025.10.13
+vllm==0.11.0
+wandb==0.22.3
